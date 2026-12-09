@@ -119,6 +119,7 @@ body { font-family: var(--font-body); background: var(--kdg-achtergrond); color:
 .begrip-body { display: none; padding: 12px 14px; font-size: 0.83rem; color: var(--kdg-donkergrijs); line-height: 1.6; }
 .begrip-body strong { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--acc1-donker); display: block; margin-bottom: 4px; }
 .begrip-body .kdg-info strong:not(:first-child), .begrip-body .kdg-info2 strong:not(:first-child) { font-size: inherit; text-transform: none; letter-spacing: normal; color: var(--kdg-zwart); display: inline; margin: 0; }
+.begrip-body .kdg-info strong:first-child, .begrip-body .kdg-info2 strong:first-child { text-transform: none; letter-spacing: 0.02em; font-size: 0.85rem; }
 
 /* TABS */
 .kdg-tabs { display: flex; border-bottom: 2px solid var(--kdg-lichtgrijs); flex-wrap: wrap; }
@@ -1067,11 +1068,11 @@ body { font-family: var(--font-body); background: var(--kdg-achtergrond); color:
           </div>
 
           <div class="begrip-kaart" onclick="wisselBegrip(this)" style="margin-bottom:8px;">
-            <div class="begrip-kop"><span>4. Heterozygote ouder met autosomaal dominante aandoening — genotype?</span><span>+</span></div>
+            <div class="begrip-kop"><span>4. Zieke vader, helft van de kinderen ziek — genotype?</span><span>+</span></div>
             <div class="begrip-body">
-              <p><strong>Opgave:</strong> Bij een autosomaal dominante aandoening heeft een heterozygote ouder 50% kans om de ziekte door te geven. Wat is het genotype van de ouder?</p>
-              <ul style="margin:8px 0 8px 18px;font-size:0.88rem;color:#333;"><li>A: AA</li><li>B: aa</li><li>C: Aa</li><li>D: A-</li></ul>
-              <div class="kdg-info" style="margin-top:8px;"><strong>✓ Juist antwoord: C — Aa</strong><br>Heterozygoot = Aa. Bij kruising Aa × aa: 50% Aa (ziek) en 50% aa (gezond).</div>
+              <p><strong>Opgave:</strong> Een vader heeft een autosomaal dominante aandoening, de moeder niet. De helft van hun kinderen heeft de aandoening. Wat is het genotype van de vader?</p>
+              <ul style="margin:8px 0 8px 18px;font-size:0.88rem;color:#333;"><li>A: AA</li><li>B: aa</li><li>C: Aa</li><li>D: Dat is niet te bepalen</li></ul>
+              <div class="kdg-info" style="margin-top:8px;"><strong>✓ Juist antwoord: C — Aa</strong><br>De moeder is gezond → <strong>aa</strong>. Was de vader <strong>AA</strong>, dan kregen alle kinderen een A en waren ze allemaal ziek (100%). Omdat maar de helft ziek is, moet de vader ook een a doorgeven → <strong>Aa</strong>.<br>Kruising Aa × aa: 50% Aa (ziek) en 50% aa (gezond).<br>B is fout: met genotype aa zou de vader zelf gezond zijn.</div>
             </div>
           </div>
 
