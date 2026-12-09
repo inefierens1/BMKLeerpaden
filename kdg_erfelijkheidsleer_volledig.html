@@ -118,6 +118,7 @@ body { font-family: var(--font-body); background: var(--kdg-achtergrond); color:
 .begrip-kop { background: var(--kdg-zwart); color: var(--kdg-wit); padding: 9px 14px; font-size: 0.88rem; font-weight: 600; font-family: var(--font-titel); display: flex; justify-content: space-between; align-items: center; }
 .begrip-body { display: none; padding: 12px 14px; font-size: 0.83rem; color: var(--kdg-donkergrijs); line-height: 1.6; }
 .begrip-body strong { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--acc1-donker); display: block; margin-bottom: 4px; }
+.begrip-body .kdg-info strong:not(:first-child), .begrip-body .kdg-info2 strong:not(:first-child) { font-size: inherit; text-transform: none; letter-spacing: normal; color: var(--kdg-zwart); display: inline; margin: 0; }
 
 /* TABS */
 .kdg-tabs { display: flex; border-bottom: 2px solid var(--kdg-lichtgrijs); flex-wrap: wrap; }
@@ -838,10 +839,10 @@ body { font-family: var(--font-body); background: var(--kdg-achtergrond); color:
               <li style="margin-bottom:4px;">B: Neen</li>
             </ul>
             <div class="kdg-info2" style="margin-top:10px;">
-              <strong>✓ Juist antwoord: A — Ja</strong><br>
+              <strong>✓ Juist antwoord: B — Neen</strong><br>
               Vader is ziek: X<sup>h</sup>Y. Moeder is gezond en geen draagster: X<sup>H</sup>X<sup>H</sup>.<br>
-              Kruising X<sup>h</sup>Y × X<sup>H</sup>X<sup>H</sup>: alle dochters worden X<sup>H</sup>X<sup>h</sup> = draagster, alle zonen worden X<sup>H</sup>Y = gezond.<br>
-              De ziekte zelf treedt dus niet op bij de directe kinderen — maar de dochters zijn draagster (X<sup>H</sup>X<sup>h</sup>) en kunnen het in de volgende generatie doorgeven aan hun zonen. De ziekte <em>kan</em> dus verder in de familie optreden.
+              Kruising X<sup>h</sup>Y × X<sup>H</sup>X<sup>H</sup>: alle dochters worden X<sup>H</sup>X<sup>h</sup> = draagster (gezond), alle zonen worden X<sup>H</sup>Y = gezond.<br>
+              Bij de kinderen zelf treedt de ziekte dus <em>niet</em> op. Let wel: de dochters zijn draagster en kunnen de ziekte doorgeven aan hun eigen zonen (de kleinkinderen).
             </div>
           </div>
         </div>
@@ -933,7 +934,7 @@ body { font-family: var(--font-body); background: var(--kdg-achtergrond); color:
             </ul>
             <div class="kdg-info" style="margin-top:10px;">
               <strong>✓ Juist antwoord: B — 25%</strong><br>
-              Linkshandige ouders zijn ll. De ouders van het vraagteken zijn beiden rechtshandig maar hebben linkshandige kinderen → beide ouders zijn drager: Ll × Ll.<br>
+              Linkshandig is recessief (ll). De vader en de moeder van het vraagteken zijn allebei rechtshandig, maar elk van hen heeft een linkshandige vader (ll). Van die vader kregen ze zeker een l-allel → beide ouders van het vraagteken zijn drager: Ll × Ll.<br>
               Kruising Ll × Ll: 25% LL, 50% Ll, 25% ll → kans op linkshandig kind = <strong>25%</strong>.
             </div>
           </div>
@@ -951,11 +952,12 @@ body { font-family: var(--font-body); background: var(--kdg-achtergrond); color:
               <li style="margin-bottom:4px;">D: Beide ouders van persoon 4 hebben geen wipneus</li>
             </ul>
             <div class="kdg-info" style="margin-top:10px;">
-              <strong>✓ Juist antwoord: B — Persoon 4 is heterozygoot</strong><br>
-              Wipneus is recessief (ww). Persoon 4 heeft geen wipneus maar heeft kinderen mét wipneus → persoon 4 moet drager zijn: genotype <strong>Ww</strong> (heterozygoot).<br>
-              A is fout: persoon 2 heeft wipneus → genotype ww (homozygoot recessief, niet heterozygoot).<br>
-              C is fout: als persoon 4 Ww is en de partner ook, kunnen kinderen 5 en 6 wél wipneus hebben.<br>
-              D is fout: persoon 2 (ouder van persoon 4) heeft wipneus.
+              <strong>✓ Juist antwoord: A — Persoon 2 is heterozygoot</strong><br>
+              Wipneus is recessief: wie een wipneus heeft, is <strong>ww</strong>.<br>
+              Persoon 2 heeft zelf geen wipneus, maar heeft kinderen mét wipneus. Elk van die kinderen kreeg een w-allel van persoon 2 → persoon 2 is zeker drager: genotype <strong>Ww</strong> (heterozygoot).<br>
+              B is fout: persoon 4 heeft geen wipneus en ook geen kinderen met een wipneus. Ze kan WW of Ww zijn; dat is niet zeker te bepalen.<br>
+              C is fout: persoon 6 is zeker Ww (zijn vader, persoon 3, is ww). Als persoon 5 drager is, kan hun kind wél een wipneus hebben.<br>
+              D is fout: de ouders van persoon 4 staan niet in de stamboom; daar kunnen we niets over zeggen.
             </div>
           </div>
         </div>
@@ -975,7 +977,7 @@ body { font-family: var(--font-body); background: var(--kdg-achtergrond); color:
               <strong>✓ Juist antwoord: D — De vrouwen 1, 2, 7 en 8</strong><br>
               X-gebonden recessief: vrouwen zijn draagster als ze één aangedaan X-chromosoom hebben (X<sup>A</sup>X<sup>a</sup>) maar zelf gezond zijn.<br>
               Vrouwen 1 en 2: hebben aangedane zonen → moeten het aangedane X doorgegeven hebben → <strong>zeker draagster</strong>.<br>
-              Vrouwen 7 en 8: hebben aangedane familieleden → erfden het aangedane X → <strong>zeker draagster</strong>.<br>
+              Vrouwen 7 en 8: hun vader is ziek (X<sup>a</sup>Y). Een vader geeft zijn X-chromosoom altijd door aan zijn dochters → <strong>zeker draagster</strong>.<br>
               Vrouwen 5 en 6: kunnen draagster zijn maar dit is niet <em>zeker</em> op basis van de stamboom.
             </div>
           </div>
@@ -995,8 +997,8 @@ body { font-family: var(--font-body); background: var(--kdg-achtergrond); color:
             <div class="kdg-info" style="margin-top:10px;">
               <strong>✓ Juist antwoord: C — Autosomaal recessief</strong><br>
               Twee gezonde ouders kunnen een aangedaan kind hebben → <strong>recessief</strong>.<br>
-              De afwijking komt voor bij zowel mannen als vrouwen → <strong>autosomaal</strong> (niet X-gebonden).<br>
-              De aandoening slaat generaties over → kenmerk van recessieve overerving.
+              Rechts in de stamboom heeft een <em>gezonde vader</em> een <em>aangedane dochter</em>. Bij X-gebonden recessief kan dat niet: een dochter krijgt altijd het X-chromosoom van haar vader, dus dan zou de vader ook ziek moeten zijn → <strong>autosomaal</strong>.<br>
+              Let op: dat zowel mannen als vrouwen aangedaan zijn, is op zich geen bewijs. Ook bij X-gebonden overerving kunnen vrouwen ziek zijn.
             </div>
           </div>
         </div>
@@ -1017,7 +1019,7 @@ body { font-family: var(--font-body); background: var(--kdg-achtergrond); color:
               Jicht komt veel vaker voor bij mannen dan bij vrouwen → wijst op X-gebonden overerving (mannen hebben maar één X).<br>
               C is fout: bij X-gebonden geeft een aangedane vader zijn X-chromosoom altijd door aan zijn dochters (die draagster worden).<br>
               D is fout: Y-chromosomaal betekent dat het kenmerk uitsluitend bij mannen voorkomt én altijd van vader op zoon gaat — dat klopt niet hier.<br>
-              A is fout: bij autosomaal dominant zouden evenveel vrouwen als mannen aangedaan zijn.
+              A is fout: rechts hebben twee gezonde ouders aangedane zonen. Bij een dominante aandoening heeft een ziek kind altijd minstens één zieke ouder.
             </div>
           </div>
         </div>
@@ -1059,8 +1061,8 @@ body { font-family: var(--font-body); background: var(--kdg-achtergrond); color:
             <div class="begrip-kop"><span>3. Autosomaal dominante aandoening — wat geldt?</span><span>+</span></div>
             <div class="begrip-body">
               <p><strong>Opgave:</strong> Wat geldt bij een autosomaal dominante aandoening?</p>
-              <ul style="margin:8px 0 8px 18px;font-size:0.88rem;color:#333;"><li>A: Enkel mannen worden getroffen</li><li>B: Dragers zijn altijd ziek</li><li>C: Enkel homozygoten zijn ziek</li><li>D: Enkel kinderen van twee zieke ouders zijn ziek</li></ul>
-              <div class="kdg-info" style="margin-top:8px;"><strong>✓ Juist antwoord: B — Dragers zijn altijd ziek</strong><br>Bij autosomaal dominant is één aangedaan allel al voldoende om ziek te zijn. Heterozygoten (Aa) zijn altijd ziek.</div>
+              <ul style="margin:8px 0 8px 18px;font-size:0.88rem;color:#333;"><li>A: Enkel mannen worden getroffen</li><li>B: Heterozygoten (Aa) zijn altijd ziek</li><li>C: Enkel homozygoten zijn ziek</li><li>D: Enkel kinderen van twee zieke ouders zijn ziek</li></ul>
+              <div class="kdg-info" style="margin-top:8px;"><strong>✓ Juist antwoord: B — Heterozygoten (Aa) zijn altijd ziek</strong><br>Bij autosomaal dominant is één aangedaan allel al voldoende om ziek te zijn. Heterozygoten (Aa) zijn dus altijd ziek. (Het woord „drager” gebruiken we enkel bij recessieve aandoeningen: iemand die het allel draagt maar zelf gezond is.)</div>
             </div>
           </div>
 
